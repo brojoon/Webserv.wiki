@@ -4,4 +4,4 @@ Host: brojoon[CRLF]
 Content-type: text/plain[CRLF]
 Content-length: 500[CRLF]
 [CRLF]
-body....
+body....[CRLF]
