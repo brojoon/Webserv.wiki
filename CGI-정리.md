@@ -44,6 +44,8 @@ GET 방식에서 URL의 뒤에 나오는 정보를 저장하거나 폼입력 정
 서버가 사용자 인증을 지원하고, 스크립트가 그 확인을 요청한다면, 이것이 확인된 사용자 이름이 된다.
 * #### `REQUEST_METHOD`
 HTML 폼이 사용하는 메쏘드. 보통 GET이나 POST이다.
+* #### `REQUEST_URI` 
+* #### `SCRIPT_NAME`
 * #### `SERVER_NAME`
 서버의 호스트 이름과 DNS alias 혹은 IP address
 * #### `SERVER_PORT`
