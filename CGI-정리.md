@@ -15,7 +15,7 @@ GET으로 보내는 경우: QUERY_STRING이라는 환경 변수를 통해 사용
 POST로 보내는 경우: 표준입력을 통해 사용자가 입력한 데이터를 보낸다.
 환경변수에 저장할 수 있는 문자열의 크기가 한정되기 때문에 POST 방식이 권장된다.
 
-CGI 환경변수
+## CGI 환경변수
 * #### `AUTH_TYPE`
 인증 타입.
 만약 client가 액세스에 인증이 필요한 경우, Request Authorization header 필드의 auth-scheme 토큰을 바탕으로 값을 셋팅해야한다.
