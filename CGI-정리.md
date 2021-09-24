@@ -45,17 +45,17 @@ GET 방식에서 URL의 뒤에 나오는 정보를 저장하거나 폼입력 정
 클라이언트의 호스트 이름
 * #### `REMOTE_USER`
 서버가 사용자 인증을 지원하고, 스크립트가 그 확인을 요청한다면, 이것이 확인된 사용자 이름이 된다.
-*#### `REQUEST_METHOD`
+* #### `REQUEST_METHOD`
 HTML 폼이 사용하는 메쏘드. 보통 GET이나 POST이다.
-*#### `REQUEST_URI`
-*#### `SCRIPT_NAME`
-*#### `SERVER_NAME`
+* #### `REQUEST_URI`
+* #### `SCRIPT_NAME`
+* #### `SERVER_NAME`
 서버의 호스트 이름과 DNS alias 혹은 IP address
-*#### `SERVER_PORT`
+* #### `SERVER_PORT`
 클라이언트 요청을 보내는 포트 번호.
-*#### `SERVER_PROTOCOL`
+* #### `SERVER_PROTOCOL`
 클라이언트 요청이 사용하는 프로토콜. 보통 HTTP 1.0 혹은 HTTP 1.1
-*#### `SERVER_SOFTWARE`
+* #### `SERVER_SOFTWARE`
 웹서버의 이름과 버전을 나타낸다.
 형식: 이름/버전
 
@@ -76,5 +76,3 @@ CGI는 웹서버가 직접 요청에 대한 프로그램을 호출하고 처리�
 기존 CGI는 요청마다 프로세스를 생성 하는반면 WAS는 요청마다
 새로운 스레드를 생성하거나 스레드풀에서 스레드를 가져와서 요청을 처리한다
 또한 웹서버와 작업을 나누기 때문에 부담을 줄일수있다.
-
-
