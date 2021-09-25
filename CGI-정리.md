@@ -44,6 +44,7 @@ GET 방식에서 URL의 뒤에 나오는 정보를 저장하거나 폼입력 정
 서버가 사용자 인증을 지원하고, 스크립트가 그 확인을 요청한다면, 이것이 확인된 사용자 이름이 된다.
 * #### `REQUEST_METHOD`
 리퀘스트 메소드 GET, POST, PUT
+* #### `REQUEST_URI`
 * #### `SCRIPT_NAME`
 ◐ http://localhost:20000/cgi-bin/ping.sh 여기서 /cgi-bin/ping.sh이부분 (실제 스크립트 위치)
 * #### `SERVER_NAME`
